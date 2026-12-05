@@ -1,0 +1,18 @@
+{
+  "name": "turn-based-rpg-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord bot version of the Turn-Based RPG prototype",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "sharp": "^0.35.6"
+  }
+}

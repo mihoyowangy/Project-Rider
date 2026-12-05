@@ -1,0 +1,1700 @@
+{
+  "owners": [
+    {
+      "id": "kamen-rider-decade",
+      "name": "Kamen Rider Decade"
+    },
+    {
+      "id": "shinken-red",
+      "name": "Shinken Red"
+    },
+    {
+      "id": "kamen-rider-g4",
+      "name": "Kamen Rider G4"
+    },
+    {
+      "id": "kamen-rider-diend",
+      "name": "Kamen Rider Diend"
+    },
+    {
+      "id": "kamen-rider-kuuga",
+      "name": "Kamen Rider Kuuga"
+    },
+    {
+      "id": "kamen-rider-agito",
+      "name": "Kamen Rider Agito"
+    },
+    {
+      "id": "kamen-rider-ryuki",
+      "name": "Kamen Rider Ryuki"
+    },
+    {
+      "id": "kamen-rider-faiz",
+      "name": "Kamen Rider Faiz"
+    },
+    {
+      "id": "kamen-rider-kaixa",
+      "name": "Kamen Rider Kaixa"
+    },
+    {
+      "id": "kamen-rider-blade",
+      "name": "Kamen Rider Blade"
+    },
+    {
+      "id": "kamen-rider-hibiki",
+      "name": "Kamen Rider Hibiki"
+    },
+    {
+      "id": "kamen-rider-ibuki",
+      "name": "Kamen Rider Ibuki"
+    },
+    {
+      "id": "kamen-rider-todoroki",
+      "name": "Kamen Rider Todoroki"
+    },
+    {
+      "id": "kamen-rider-kabuto",
+      "name": "Kamen Rider Kabuto"
+    },
+    {
+      "id": "kamen-rider-den-o",
+      "name": "Kamen Rider Den-O"
+    },
+    {
+      "id": "kamen-rider-kiva",
+      "name": "Kamen Rider Kiva"
+    },
+    {
+      "id": "kamen-rider-skull",
+      "name": "Kamen Rider Skull"
+    },
+    {
+      "id": "kamen-rider-w",
+      "name": "Kamen Rider W"
+    },
+    {
+      "id": "kamen-rider-ooo",
+      "name": "Kamen Rider OOO"
+    },
+    {
+      "id": "kamen-rider-fourze",
+      "name": "Kamen Rider Fourze"
+    },
+    {
+      "id": "kamen-rider-wizard",
+      "name": "Kamen Rider Wizard"
+    },
+    {
+      "id": "kamen-rider-gaim",
+      "name": "Kamen Rider Gaim"
+    },
+    {
+      "id": "kamen-rider-drive",
+      "name": "Kamen Rider Drive"
+    },
+    {
+      "id": "kamen-rider-ghost",
+      "name": "Kamen Rider Ghost"
+    },
+    {
+      "id": "kamen-rider-ex-aid",
+      "name": "Kamen Rider Ex-Aid"
+    },
+    {
+      "id": "kamen-rider-build",
+      "name": "Kamen Rider Build"
+    },
+    {
+      "id": "kamen-rider-zi-o",
+      "name": "Kamen Rider Zi-O"
+    },
+    {
+      "id": "kamen-rider-ichigo-nigo",
+      "name": "Kamen Rider Ichigo & Nigo"
+    },
+    {
+      "id": "riderman",
+      "name": "Riderman"
+    },
+    {
+      "id": "kamen-rider-v3",
+      "name": "Kamen Rider V3"
+    },
+    {
+      "id": "kamen-rider-v3-riderman",
+      "name": "Kamen Rider V3 & Riderman"
+    },
+    {
+      "id": "kamen-rider-x",
+      "name": "Kamen Rider X"
+    },
+    {
+      "id": "kamen-rider-amazon",
+      "name": "Kamen Rider Amazon"
+    },
+    {
+      "id": "kamen-rider-x-amazon",
+      "name": "Kamen Rider X & Amazon"
+    },
+    {
+      "id": "kamen-rider-stronger-skyrider",
+      "name": "Kamen Rider Stronger & Skyrider"
+    },
+    {
+      "id": "kamen-rider-stronger",
+      "name": "Kamen Rider Stronger"
+    },
+    {
+      "id": "kamen-rider-zx",
+      "name": "Kamen Rider ZX"
+    },
+    {
+      "id": "kamen-rider-super-1",
+      "name": "Kamen Rider Super-1"
+    },
+    {
+      "id": "kamen-rider-super-1-zx",
+      "name": "Kamen Rider Super-1 & ZX"
+    },
+    {
+      "id": "kamen-rider-black",
+      "name": "Kamen Rider Black"
+    },
+    {
+      "id": "kamen-rider-black-rx",
+      "name": "Kamen Rider Black RX"
+    },
+    {
+      "id": "kamen-rider-black-black-rx",
+      "name": "Kamen Rider Black & Black RX"
+    },
+    {
+      "id": "kamen-rider-shin",
+      "name": "Kamen Rider Shin"
+    },
+    {
+      "id": "kamen-rider-j",
+      "name": "Kamen Rider J"
+    },
+    {
+      "id": "kamen-rider-shin-zo-j",
+      "name": "Kamen Rider Shin, ZO & J"
+    }
+  ],
+  "moves": [
+    {
+      "id": "kamen-rider-decade-attack-slash",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Slash",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.2
+      ],
+      "damageText": "120% ATK (Physical / Single)",
+      "description": "Transforms the Ride Booker into Sword Mode and slashes the target with high-speed magenta energy.",
+      "effect": "Fast basic strike with +15% Accuracy. Switches the Ride Booker to Sword Mode; Basic Attack deals +50% damage as Melee until Blast is used."
+    },
+    {
+      "id": "kamen-rider-decade-attack-blast",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Blast",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.15
+      ],
+      "damageText": "115% ATK (Ranged / Multi-Hit 3x)",
+      "description": "Transforms the Ride Booker into Gun Mode and fires a rapid volley of magenta energy bullets.",
+      "effect": "Strikes 3 consecutive times; effective at breaking thin Shields. Switches the Ride Booker to Gun Mode; Basic Attack deals +35% damage as Ranged until Slash is used."
+    },
+    {
+      "id": "kamen-rider-decade-attack-illusion",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Illusion",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.4
+      ],
+      "damageText": "140% ATK (Physical / Multi-Hit)",
+      "description": "Creates 3–4 physical afterimages of Decade to confuse the opponent and strike simultaneously from multiple angles.",
+      "effect": "Increases user's Evasion by +30% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-decade-attack-invisible",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Invisible",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Utility / Stealth)",
+      "description": "Renders Decade completely invisible to evade incoming attacks or ambush the opponent.",
+      "effect": "Grants immunity to enemy attacks for 1 turn; user's next attack gains +50% Crit Damage."
+    },
+    {
+      "id": "kamen-rider-decade-attack-barrier",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Barrier",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Defense)",
+      "description": "Projects a card-shaped magenta energy barrier in front of the user to block long-range assaults.",
+      "effect": "Blocks 100% of Ranged and Magic Damage for 1 turn."
+    },
+    {
+      "id": "kamen-rider-decade-attack-telekinesis",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "attack",
+      "name": "Telekinesis",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Earth / AoE)",
+      "description": "(Violent Emotion) Lifts debris and boulders across the arena using psychokinesis and hurls them at enemies.",
+      "effect": "Hits all enemies and reduces their Speed by 15% for 2 turns."
+    },
+    {
+      "id": "shinken-red-attack-rekka-daizantou",
+      "ownerId": "shinken-red",
+      "ownerName": "Shinken Red",
+      "type": "attack",
+      "name": "Rekka Daizantou",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Fire / AoE)",
+      "description": "(Crossover Shinken Red - Shinkenger) Summons the giant flame greatsword Rekka Daizantou for a wide fiery slash or cannon blast.",
+      "effect": "Hits all enemies and inflicts Burn for 2 turns."
+    },
+    {
+      "id": "kamen-rider-g4-attack-gigant",
+      "ownerId": "kamen-rider-g4",
+      "ownerName": "Kamen Rider G4",
+      "type": "attack",
+      "name": "Gigant",
+      "apCost": 3,
+      "damageMultipliers": [
+        2.1
+      ],
+      "damageText": "210% ATK (Explosive / AoE)",
+      "description": "(Crossover Kamen Rider G4) Summons the massive shoulder-mounted missile launcher Gigant to fire high-explosive warheads.",
+      "effect": "Hits all enemies and ignores 25% of target DEF."
+    },
+    {
+      "id": "kamen-rider-decade-final-decade",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "final",
+      "name": "Decade",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.8
+      ],
+      "damageText": "280% ATK (Dimension / Single)",
+      "description": "Manifests 10 giant energy cards lined up in mid-air, dashing through all of them to deliver the Dimension Kick.",
+      "effect": "Deals True Damage (bypasses Shield and DEF) and inflicts Knockback."
+    },
+    {
+      "id": "kamen-rider-decade-final-decade-complete",
+      "ownerId": "kamen-rider-decade",
+      "ownerName": "Kamen Rider Decade",
+      "type": "final",
+      "name": "Decade (Complete)",
+      "apCost": 4,
+      "damageMultipliers": [
+        3
+      ],
+      "damageText": "300% ATK (Dimension / AoE)",
+      "description": "(Complete / Complete 21) Summons projections of all main Riders in their ultimate forms to unleash their finishing attacks simultaneously.",
+      "effect": "Hits all enemies and bypasses all types of Shields and Immunities."
+    },
+    {
+      "id": "kamen-rider-diend-attack-cross-attack",
+      "ownerId": "kamen-rider-diend",
+      "ownerName": "Kamen Rider Diend",
+      "type": "attack",
+      "name": "Cross Attack",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Multi-Hit / AoE)",
+      "description": "Commands all summoned Riders to fire and strike the targets simultaneously.",
+      "effect": "Increases Damage by +15% for each active ally or summon on the field."
+    },
+    {
+      "id": "kamen-rider-diend-final-diend",
+      "ownerId": "kamen-rider-diend",
+      "ownerName": "Kamen Rider Diend",
+      "type": "final",
+      "name": "Diend",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.8
+      ],
+      "damageText": "280% ATK (Energy / Line AoE)",
+      "description": "Transforms Diend into a giant Diendriver cannon and fires a massive energy laser (Dimension Shoot).",
+      "effect": "Duo combo attack that pierces through an entire line of enemies."
+    },
+    {
+      "id": "kamen-rider-kuuga-attack-dragon",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "attack",
+      "name": "Dragon",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.35
+      ],
+      "damageText": "135% ATK (Pierce / Single)",
+      "description": "Summons the Dragon Rod staff and pierces the enemy's vital point with a surge of energy (Splash Dragon).",
+      "effect": "Ignores 30% of the target's physical DEF."
+    },
+    {
+      "id": "kamen-rider-kuuga-attack-pegasus",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "attack",
+      "name": "Pegasus",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.5
+      ],
+      "damageText": "150% ATK (Wind / Ranged)",
+      "description": "Summons the Pegasus Bowgun and fires compressed air bolts (Blast Pegasus) with pinpoint precision.",
+      "effect": "Guaranteed Hit (cannot be dodged by Evasion)."
+    },
+    {
+      "id": "kamen-rider-kuuga-attack-gouram",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "attack",
+      "name": "Gouram",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Physical / Single)",
+      "description": "Summons the giant metallic stag beetle Gouram from the sky to ram and clamp down on the target.",
+      "effect": "40% chance to inflict Stun (target skips action) for 1 turn."
+    },
+    {
+      "id": "kamen-rider-kuuga-attack-titan",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "attack",
+      "name": "Titan",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.7
+      ],
+      "damageText": "170% ATK (Heavy / Single)",
+      "description": "Summons the heavy greatsword Titan Sword and delivers a full-powered cleaving strike (Calamity Titan).",
+      "effect": "Increases user's DEF by +20% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-kuuga-attack-mighty",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "attack",
+      "name": "Mighty",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Fire / Single)",
+      "description": "Unleashes the Mighty Kick, channeling Linto seal fire energy into the target until it detonates.",
+      "effect": "Deals +20% bonus damage if the target is currently Stunned."
+    },
+    {
+      "id": "kamen-rider-kuuga-final-kuuga",
+      "ownerId": "kamen-rider-kuuga",
+      "ownerName": "Kamen Rider Kuuga",
+      "type": "final",
+      "name": "Kuuga",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.65
+      ],
+      "damageText": "265% ATK (Fire + Physical / Single)",
+      "description": "Transforms Kuuga into the giant beetle Decade Gouram, grabbing the enemy and slamming into them at full speed (Decade Assault).",
+      "effect": "75% chance to inflict Stun for 1 turn."
+    },
+    {
+      "id": "kamen-rider-agito-attack-storm",
+      "ownerId": "kamen-rider-agito",
+      "ownerName": "Kamen Rider Agito",
+      "type": "attack",
+      "name": "Storm",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Wind / AoE)",
+      "description": "Spins the twin-bladed Storm Halberd to generate a raging whirlwind that blasts enemies back.",
+      "effect": "Hits all enemies and reduces their Speed by 15%."
+    },
+    {
+      "id": "kamen-rider-agito-attack-flame",
+      "ownerId": "kamen-rider-agito",
+      "ownerName": "Kamen Rider Agito",
+      "type": "attack",
+      "name": "Flame",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.55
+      ],
+      "damageText": "155% ATK (Fire / Single)",
+      "description": "Unfolds the Cross Horn and slashes with the superheated Flame Saber (Saber Slash).",
+      "effect": "Inflicts Burn for 2 turns."
+    },
+    {
+      "id": "kamen-rider-agito-attack-tornador",
+      "ownerId": "kamen-rider-agito",
+      "ownerName": "Kamen Rider Agito",
+      "type": "attack",
+      "name": "Tornador",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Physical / Line AoE)",
+      "description": "Summons the Machine Tornador motorcycle in Slider Mode to ram enemies at extreme speed.",
+      "effect": "Strikes a line of enemies in sequence."
+    },
+    {
+      "id": "kamen-rider-agito-final-agito",
+      "ownerId": "kamen-rider-agito",
+      "ownerName": "Kamen Rider Agito",
+      "type": "final",
+      "name": "Agito",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.6
+      ],
+      "damageText": "260% ATK (Light + Fire / Single)",
+      "description": "Rides atop the Machine Tornador, projects Agito's energy crest on the ground, and rockets into the target (Decade Tornador).",
+      "effect": "Gains +35% Crit Rate for this attack."
+    },
+    {
+      "id": "kamen-rider-ryuki-attack-guard-vent",
+      "ownerId": "kamen-rider-ryuki",
+      "ownerName": "Kamen Rider Ryuki",
+      "type": "attack",
+      "name": "Guard Vent",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Defense)",
+      "description": "Summons the dragon-wing Drag Shield to block incoming enemy attacks.",
+      "effect": "Reduces incoming damage taken by 60% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-ryuki-attack-sword-vent",
+      "ownerId": "kamen-rider-ryuki",
+      "ownerName": "Kamen Rider Ryuki",
+      "type": "attack",
+      "name": "Sword Vent",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.25
+      ],
+      "damageText": "125% ATK (Physical / Single)",
+      "description": "Summons the dragon-tail blade Drag Saber to execute a quick close-range slash.",
+      "effect": "Fast strike with +15% bonus Crit Rate."
+    },
+    {
+      "id": "kamen-rider-ryuki-attack-strike-vent",
+      "ownerId": "kamen-rider-ryuki",
+      "ownerName": "Kamen Rider Ryuki",
+      "type": "attack",
+      "name": "Strike Vent",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Fire / Single)",
+      "description": "Summons the dragon-head gauntlet Dragclaw on the right arm to launch a blazing fireball.",
+      "effect": "35% chance to inflict Burn for 2 turns."
+    },
+    {
+      "id": "kamen-rider-ryuki-attack-advent",
+      "ownerId": "kamen-rider-ryuki",
+      "ownerName": "Kamen Rider Ryuki",
+      "type": "attack",
+      "name": "Advent",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.9
+      ],
+      "damageText": "190% ATK (Fire / AoE)",
+      "description": "Summons the red dragon Contract Monster Dragreder to engulf the battlefield in a massive stream of fire.",
+      "effect": "High-output area attack hitting all enemies."
+    },
+    {
+      "id": "kamen-rider-ryuki-final-ryuki",
+      "ownerId": "kamen-rider-ryuki",
+      "ownerName": "Kamen Rider Ryuki",
+      "type": "final",
+      "name": "Ryuki",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Fire / Single)",
+      "description": "Leaps into the air alongside Dragreder, using its flames as propulsion for a blazing dragon kick (Decade Dragoon).",
+      "effect": "Inflicts heavy Burn (2x normal burn damage) for 2 turns."
+    },
+    {
+      "id": "kamen-rider-faiz-attack-sparkle-cut",
+      "ownerId": "kamen-rider-faiz",
+      "ownerName": "Kamen Rider Faiz",
+      "type": "attack",
+      "name": "Sparkle Cut",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.4
+      ],
+      "damageText": "140% ATK (Energy / Single)",
+      "description": "Channels crimson energy into the Faiz Edge sword to unleash a shockwave slash.",
+      "effect": "Reduces target's DEF by 15% for 2 turns."
+    },
+    {
+      "id": "kamen-rider-faiz-attack-auto-vajin",
+      "ownerId": "kamen-rider-faiz",
+      "ownerName": "Kamen Rider Faiz",
+      "type": "attack",
+      "name": "Auto Vajin",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Ranged / Multi-Hit 4x)",
+      "description": "Summons the Auto Vajin motorcycle in Battle Mode to barrage enemies with machine-gun fire and heavy punches.",
+      "effect": "Fires 4 consecutive hits at random targets."
+    },
+    {
+      "id": "kamen-rider-faiz-attack-crimson-smash",
+      "ownerId": "kamen-rider-faiz",
+      "ownerName": "Kamen Rider Faiz",
+      "type": "attack",
+      "name": "Crimson Smash",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Energy / Single)",
+      "description": "Locks onto the target with a crimson energy cone from the Faiz Pointer, then drills straight through them with a flying kick.",
+      "effect": "Bypasses Shields and ignores 40% of target DEF."
+    },
+    {
+      "id": "kamen-rider-kaixa-attack-side-basshar",
+      "ownerId": "kamen-rider-kaixa",
+      "ownerName": "Kamen Rider Kaixa",
+      "type": "attack",
+      "name": "Side Basshar",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Explosive / AoE)",
+      "description": "(Kamen Rider Kaixa) Summons the Side Basshar mecha walker to fire a barrage of missiles and heavy cannons.",
+      "effect": "Deals heavy explosive area damage to all enemies."
+    },
+    {
+      "id": "kamen-rider-faiz-final-faiz",
+      "ownerId": "kamen-rider-faiz",
+      "ownerName": "Kamen Rider Faiz",
+      "type": "final",
+      "name": "Faiz",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Energy / Line AoE)",
+      "description": "Transforms Faiz into a giant Faiz Blaster photon cannon and fires a devastating energy beam (Decade Photon).",
+      "effect": "Laser beam pierces through an entire column of enemies from front to back."
+    },
+    {
+      "id": "kamen-rider-blade-attack-metal",
+      "ownerId": "kamen-rider-blade",
+      "ownerName": "Kamen Rider Blade",
+      "type": "attack",
+      "name": "Metal",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Defense Buff)",
+      "description": "Coats the user's body in Metal Trilobite armor, shrugging off conventional weapon strikes.",
+      "effect": "Increases DEF by +50% and reflects 20% of melee damage back to attackers for 2 turns."
+    },
+    {
+      "id": "kamen-rider-blade-attack-mach",
+      "ownerId": "kamen-rider-blade",
+      "ownerName": "Kamen Rider Blade",
+      "type": "attack",
+      "name": "Mach",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.1
+      ],
+      "damageText": "110% ATK (Buff + Attack)",
+      "description": "Activates the Mach Jaguar card to multiply movement and attack speed several times over.",
+      "effect": "Grants the user an immediate Extra Turn (or +40% Speed)."
+    },
+    {
+      "id": "kamen-rider-blade-attack-lightning-slash",
+      "ownerId": "kamen-rider-blade",
+      "ownerName": "Kamen Rider Blade",
+      "type": "attack",
+      "name": "Lightning Slash",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.5
+      ],
+      "damageText": "150% ATK (Thunder / Single)",
+      "description": "Channels high-voltage electricity into the Blay Rouzer sword to cleave the opponent.",
+      "effect": "30% chance to inflict Paralyze (immobilized for 1 turn)."
+    },
+    {
+      "id": "kamen-rider-blade-attack-lightning-blast",
+      "ownerId": "kamen-rider-blade",
+      "ownerName": "Kamen Rider Blade",
+      "type": "attack",
+      "name": "Lightning Blast",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.8
+      ],
+      "damageText": "180% ATK (Thunder / Single)",
+      "description": "Combines jumping kick force with lightning to deliver an electrified Rider Kick.",
+      "effect": "Deals +25% bonus damage if used right after Attack Ride: Mach."
+    },
+    {
+      "id": "kamen-rider-blade-final-blade",
+      "ownerId": "kamen-rider-blade",
+      "ownerName": "Kamen Rider Blade",
+      "type": "final",
+      "name": "Blade",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Thunder / Single)",
+      "description": "Transforms Blade into the giant Blade Blade greatsword, which Decade wields to bisect the enemy (Decade Edge).",
+      "effect": "Dispels all active defensive Buffs on the target."
+    },
+    {
+      "id": "kamen-rider-hibiki-attack-onibi",
+      "ownerId": "kamen-rider-hibiki",
+      "ownerName": "Kamen Rider Hibiki",
+      "type": "attack",
+      "name": "Onibi",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.35
+      ],
+      "damageText": "135% ATK (Fire / Single)",
+      "description": "Breathes purple fireballs from the Oni visor mouth to scorch enemies at point-blank range.",
+      "effect": "A surprise strike. Counter effects are not used in this duel mode."
+    },
+    {
+      "id": "kamen-rider-ibuki-attack-ongeki-shinpou",
+      "ownerId": "kamen-rider-ibuki",
+      "ownerName": "Kamen Rider Ibuki",
+      "type": "attack",
+      "name": "Ongeki Shinpou",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Wind / Ranged)",
+      "description": "(Kamen Rider Ibuki) Fires high-pressure wind bullets from the Ongekikan Reppuu trumpet.",
+      "effect": "A long-range attack. Counter effects are not used in this duel mode."
+    },
+    {
+      "id": "kamen-rider-hibiki-attack-ongekibou-rekka",
+      "ownerId": "kamen-rider-hibiki",
+      "ownerName": "Kamen Rider Hibiki",
+      "type": "attack",
+      "name": "Ongekibou Rekka",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.55
+      ],
+      "damageText": "155% ATK (Fire / Multi-Hit 2x)",
+      "description": "Summons a pair of flaming Ongekibou Rekka drumsticks to pummel and ignite the opponent in rapid succession.",
+      "effect": "Hits 2 times and increases Crit Rate by +20%."
+    },
+    {
+      "id": "kamen-rider-todoroki-attack-ongeki-shingen",
+      "ownerId": "kamen-rider-todoroki",
+      "ownerName": "Kamen Rider Todoroki",
+      "type": "attack",
+      "name": "Ongeki Shingen",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.55
+      ],
+      "damageText": "155% ATK (Thunder / AoE)",
+      "description": "(Kamen Rider Todoroki) Strums the Ongekigen Retsurai guitar to unleash lightning shockwaves.",
+      "effect": "Hits all enemies with a 25% chance to inflict Paralyze."
+    },
+    {
+      "id": "kamen-rider-hibiki-final-hibiki",
+      "ownerId": "kamen-rider-hibiki",
+      "ownerName": "Kamen Rider Hibiki",
+      "type": "final",
+      "name": "Hibiki",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.65
+      ],
+      "damageText": "265% ATK (Sound + Fire / AoE)",
+      "description": "Transforms Hibiki into a giant Ongekiko taiko drum attached to the enemy, then drums on it until it detonates (Decade Wave).",
+      "effect": "Hits all enemies and reduces their ATK and DEF by 20%."
+    },
+    {
+      "id": "kamen-rider-kabuto-attack-clock-up",
+      "ownerId": "kamen-rider-kabuto",
+      "ownerName": "Kamen Rider Kabuto",
+      "type": "attack",
+      "name": "Clock Up",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Speed Buff)",
+      "description": "Manipulates Tachyon particles to move at near-light speed, making time appear frozen around the user.",
+      "effect": "Always acts first (Priority First) for 2 turns; grants +45% Evasion and +25% Crit Rate."
+    },
+    {
+      "id": "kamen-rider-kabuto-attack-rider-kick",
+      "ownerId": "kamen-rider-kabuto",
+      "ownerName": "Kamen Rider Kabuto",
+      "type": "attack",
+      "name": "Rider Kick",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Energy / Melee)",
+      "description": "Executes a Tachyon-charged roundhouse kick (1-2-3 Rider Kick).",
+      "effect": "Standard 185% ATK attack. The Counter bonus is not used in this duel mode."
+    },
+    {
+      "id": "kamen-rider-kabuto-final-kabuto",
+      "ownerId": "kamen-rider-kabuto",
+      "ownerName": "Kamen Rider Kabuto",
+      "type": "final",
+      "name": "Kabuto",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Energy / Single)",
+      "description": "Transforms Kabuto into the giant Zecter Kabuto beetle and rockets through the enemy at light speed (Decade Meteor).",
+      "effect": "Guaranteed Critical Hit if the user is still under Clock Up status."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-ore-sanjou",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "Ore, Sanjou!",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.3
+      ],
+      "damageText": "130% ATK (Buff + Attack)",
+      "description": "Strikes Momotaros's iconic pose to fire up fighting spirit before slashing with the DenGasher.",
+      "effect": "Increases user's ATK by +25% for 2 turns."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-kotae-wa-kiitenai",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "Kotae wa Kiitenai",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.35
+      ],
+      "damageText": "135% ATK (Pierce / Single)",
+      "description": "Adopts Urataros's fighting style with the DenGasher Rod Mode spear to thrust and provoke the opponent.",
+      "effect": "Forces the target to attack only the user (Taunt) for 1 turn."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-tsuppari",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "Tsuppari",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.4
+      ],
+      "damageText": "140% ATK (Physical / Knockback)",
+      "description": "Delivers a full-force sumo palm thrust to knock the enemy off balance.",
+      "effect": "Delays the target's next turn (Turn Delay 25%)."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-boku-ni-tsuraretemiru",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "Boku ni Tsuraretemiru?",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Water / Single)",
+      "description": "Locks the target's movement with a blue aura before landing a precise spear thrust.",
+      "effect": "Reduces target's Accuracy by 20%."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-nakeru-de",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "Nakeru de",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Heavy / Single)",
+      "description": "Adopts Kintaros's brute-strength style to deliver a crushing overhead chop with DenGasher Ax Mode.",
+      "effect": "Instantly shatters the target's Shield before dealing damage."
+    },
+    {
+      "id": "kamen-rider-den-o-attack-denliner",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "attack",
+      "name": "DenLiner",
+      "apCost": 3,
+      "damageMultipliers": [
+        2
+      ],
+      "damageText": "200% ATK (Explosive / AoE)",
+      "description": "Summons the time-traveling train DenLiner to unleash a full cannon barrage from all train cars.",
+      "effect": "Deals heavy explosive damage to all enemies."
+    },
+    {
+      "id": "kamen-rider-den-o-final-den-o",
+      "ownerId": "kamen-rider-den-o",
+      "ownerName": "Kamen Rider Den-O",
+      "type": "final",
+      "name": "Den-O",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Fire + Slash / Single)",
+      "description": "Transforms Momotaros into the giant Momotarosword, which Decade swings to cleave the target (Decade Liner).",
+      "effect": "Strikes 2 consecutive times (physical blade slash + fiery aura wave)."
+    },
+    {
+      "id": "kamen-rider-kiva-attack-basshaa-magnum",
+      "ownerId": "kamen-rider-kiva",
+      "ownerName": "Kamen Rider Kiva",
+      "type": "attack",
+      "name": "Basshaa Magnum",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Water / Ranged)",
+      "description": "Summons the Basshaa Magnum pistol to fire high-pressure water bullets at the enemy's weak spot.",
+      "effect": "High chance to land a Critical Hit (+30% Crit Rate)."
+    },
+    {
+      "id": "kamen-rider-kiva-attack-garulu-saber",
+      "ownerId": "kamen-rider-kiva",
+      "ownerName": "Kamen Rider Kiva",
+      "type": "attack",
+      "name": "Garulu Saber",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.55
+      ],
+      "damageText": "155% ATK (Physical / Single)",
+      "description": "Summons the werewolf blade Garulu Saber to savagely tear into the opponent at feral speed.",
+      "effect": "Restores user's HP equal to 15% of damage dealt (Lifesteal)."
+    },
+    {
+      "id": "kamen-rider-kiva-attack-dogga-hammer",
+      "ownerId": "kamen-rider-kiva",
+      "ownerName": "Kamen Rider Kiva",
+      "type": "attack",
+      "name": "Dogga Hammer",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Heavy / Single)",
+      "description": "Summons the colossal Dogga Hammer to smash the ground and freeze the enemy in place with purple lightning.",
+      "effect": "50% chance to inflict Stun for 1 turn."
+    },
+    {
+      "id": "kamen-rider-kiva-final-kiva",
+      "ownerId": "kamen-rider-kiva",
+      "ownerName": "Kamen Rider Kiva",
+      "type": "final",
+      "name": "Kiva",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Dark + Pierce / Single)",
+      "description": "Transforms Kiva into the giant Kiva Arrow bow and fires a golden bat-energy arrow piercing the target (Decade Fang).",
+      "effect": "Ignores 50% of target DEF and restores 20% of user's HP."
+    },
+    {
+      "id": "kamen-rider-skull-attack-skull-magnum",
+      "ownerId": "kamen-rider-skull",
+      "ownerName": "Kamen Rider Skull",
+      "type": "attack",
+      "name": "Skull Magnum",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Dark / Ranged)",
+      "description": "(Kamen Rider Skull) Fires high-precision skull-shaped energy bullets from the Skull Magnum.",
+      "effect": "Ignores 30% DEF and increases Crit Rate by +25%."
+    },
+    {
+      "id": "kamen-rider-w-attack-maximum-drive",
+      "ownerId": "kamen-rider-w",
+      "ownerName": "Kamen Rider W",
+      "type": "attack",
+      "name": "Maximum Drive",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.9
+      ],
+      "damageText": "190% ATK (Wind + Dark / Single)",
+      "description": "Activates the Gaia Memory in the Double Driver to execute the split flying kick Joker Extreme.",
+      "effect": "Strikes in 2 consecutive hits that pierce enemy defenses."
+    },
+    {
+      "id": "kamen-rider-w-final-w",
+      "ownerId": "kamen-rider-w",
+      "ownerName": "Kamen Rider W",
+      "type": "final",
+      "name": "W",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Wind + Dark / Single)",
+      "description": "Splits W's body into two green-and-black energy halves that slam into the enemy from both sides (Decade CycloneJoker).",
+      "effect": "Reduces target's DEF and Elemental RES by 25% for 2 turns."
+    },
+    {
+      "id": "kamen-rider-ooo-attack-scanning-charge",
+      "ownerId": "kamen-rider-ooo",
+      "ownerName": "Kamen Rider OOO",
+      "type": "attack",
+      "name": "Scanning Charge",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Multi-Element / Single)",
+      "description": "Scans Core Medals with the O Scanner to unleash a Medajalibur slash or combo kick.",
+      "effect": "Attack element automatically adapts to match the target's elemental weakness."
+    },
+    {
+      "id": "kamen-rider-ooo-final-ooo",
+      "ownerId": "kamen-rider-ooo",
+      "ownerName": "Kamen Rider OOO",
+      "type": "final",
+      "name": "OOO",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Multi-Element / Single)",
+      "description": "Leaps through three giant red, yellow, and green Core Medal energy rings to deliver a colossal Tatoba Kick.",
+      "effect": "Always counts as hitting an Elemental Weakness (+30% bonus damage)."
+    },
+    {
+      "id": "kamen-rider-fourze-attack-limit-break",
+      "ownerId": "kamen-rider-fourze",
+      "ownerName": "Kamen Rider Fourze",
+      "type": "attack",
+      "name": "Limit Break",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.9
+      ],
+      "damageText": "190% ATK (Fire + Physical / Single)",
+      "description": "Pulls the Fourze Driver lever to ignite rocket-propelled thrust for the Rocket Drill Kick.",
+      "effect": "Increases user's ATK by +15% before the strike lands."
+    },
+    {
+      "id": "kamen-rider-fourze-final-fourze",
+      "ownerId": "kamen-rider-fourze",
+      "ownerName": "Kamen Rider Fourze",
+      "type": "final",
+      "name": "Fourze",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Fire + Pierce / Single)",
+      "description": "Activates giant Rocket and Drill modules simultaneously, launching skyward before crashing down onto the enemy.",
+      "effect": "Shatters Shields and reduces target's DEF by 30%."
+    },
+    {
+      "id": "kamen-rider-wizard-attack-slash-strike",
+      "ownerId": "kamen-rider-wizard",
+      "ownerName": "Kamen Rider Wizard",
+      "type": "attack",
+      "name": "Slash Strike",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Fire + Magic / Single)",
+      "description": "Scans a Wizard Ring on the WizardSwordGun to unleash a flame-magic circle sword slash.",
+      "effect": "Inflicts Burn and completely ignores physical DEF."
+    },
+    {
+      "id": "kamen-rider-wizard-final-wizard",
+      "ownerId": "kamen-rider-wizard",
+      "ownerName": "Kamen Rider Wizard",
+      "type": "final",
+      "name": "Wizard",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Magic + Fire / AoE)",
+      "description": "Expands a massive magic circle at the foot and delivers a mana-charged flying kick (Strike Wizard).",
+      "effect": "Hits the primary target and deals 50% splash damage to all other enemies."
+    },
+    {
+      "id": "kamen-rider-gaim-attack-daidaimaru",
+      "ownerId": "kamen-rider-gaim",
+      "ownerName": "Kamen Rider Gaim",
+      "type": "attack",
+      "name": "Daidaimaru",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Physical / Multi-Hit 2x)",
+      "description": "Summons the orange Daidaimaru blade and combines it with the Musou Saber for a rapid twin-blade combo.",
+      "effect": "Strikes 2 times and increases user's ATK by +15% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-gaim-attack-hinawadaidai-dj-ju",
+      "ownerId": "kamen-rider-gaim",
+      "ownerName": "Kamen Rider Gaim",
+      "type": "attack",
+      "name": "Hinawadaidai-DJ-Ju",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Fire / AoE)",
+      "description": "(CSM Neo Decadriver) Summons the heavy DJ cannon to blast wide-area fiery energy orbs.",
+      "effect": "Hits all enemies and inflicts Burn for 2 turns."
+    },
+    {
+      "id": "kamen-rider-gaim-attack-squash",
+      "ownerId": "kamen-rider-gaim",
+      "ownerName": "Kamen Rider Gaim",
+      "type": "attack",
+      "name": "Squash",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Energy / Line AoE)",
+      "description": "Cuts the Sengoku Driver blade to launch a giant orange-slice energy wave (Naginata Musou Slicer).",
+      "effect": "Hits a line of enemies with +25% bonus Crit Rate."
+    },
+    {
+      "id": "kamen-rider-gaim-final-gaim",
+      "ownerId": "kamen-rider-gaim",
+      "ownerName": "Kamen Rider Gaim",
+      "type": "final",
+      "name": "Gaim",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Energy + Physical / Single)",
+      "description": "Leaps into the air with a giant projected orange slice and rockets through it into the target (Burai Kick).",
+      "effect": "Deals +30% bonus damage against Boss or Heavy enemies."
+    },
+    {
+      "id": "kamen-rider-drive-attack-handle-ken",
+      "ownerId": "kamen-rider-drive",
+      "ownerName": "Kamen Rider Drive",
+      "type": "attack",
+      "name": "Handle-Ken",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.55
+      ],
+      "damageText": "155% ATK (Physical / Single)",
+      "description": "Summons the steering-wheel sword Handle-Ken and turns the wheel to execute a high-speed Drift Slash.",
+      "effect": "Increases user's Speed by +20% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-drive-attack-door-ju",
+      "ownerId": "kamen-rider-drive",
+      "ownerName": "Kamen Rider Drive",
+      "type": "attack",
+      "name": "Door-Ju",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Ranged / Single)",
+      "description": "(CSM Neo Decadriver) Summons the car-door gun Door-Ju to fire high-velocity energy rounds.",
+      "effect": "Guaranteed Hit and reduces target's Evasion by 20%."
+    },
+    {
+      "id": "kamen-rider-drive-attack-full-throttle",
+      "ownerId": "kamen-rider-drive",
+      "ownerName": "Kamen Rider Drive",
+      "type": "attack",
+      "name": "Full Throttle",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Physical / Multi-Hit 3x)",
+      "description": "Presses the Shift Brace lever to push engine speed to the limit, blitzing the target from multiple angles.",
+      "effect": "Damage scales higher based on the Speed difference between user and target."
+    },
+    {
+      "id": "kamen-rider-drive-final-drive",
+      "ownerId": "kamen-rider-drive",
+      "ownerName": "Kamen Rider Drive",
+      "type": "final",
+      "name": "Drive",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Physical / Single)",
+      "description": "Summons Tridoron to circle the enemy while Drive ricochets off energy tires to smash the target (Speedrop).",
+      "effect": "Strikes 3 consecutive times and ignores 35% of target DEF."
+    },
+    {
+      "id": "kamen-rider-ghost-attack-gangun-saber",
+      "ownerId": "kamen-rider-ghost",
+      "ownerName": "Kamen Rider Ghost",
+      "type": "attack",
+      "name": "GanGun Saber",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Spirit / Single)",
+      "description": "Wields the GanGun Saber across multiple forms to slash enemies with heroic spirit energy.",
+      "effect": "Increases user's Evasion by +20% for 1 turn."
+    },
+    {
+      "id": "kamen-rider-ghost-attack-sunglasslasher",
+      "ownerId": "kamen-rider-ghost",
+      "ownerName": "Kamen Rider Ghost",
+      "type": "attack",
+      "name": "Sunglasslasher",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Spirit + Fire / Single)",
+      "description": "(CSM Neo Decadriver) Summons the Sunglasslasher blade and loads two Eyecons for a blazing spirit slash.",
+      "effect": "Ignores physical DEF and inflicts Burn."
+    },
+    {
+      "id": "kamen-rider-ghost-final-ghost",
+      "ownerId": "kamen-rider-ghost",
+      "ownerName": "Kamen Rider Ghost",
+      "type": "final",
+      "name": "Ghost",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Spirit / Single)",
+      "description": "Pulls the Ghost Driver lever to unleash the dimension-piercing spirit kick Omega Drive.",
+      "effect": "Bypasses enemy physical Immunities and Shields."
+    },
+    {
+      "id": "kamen-rider-ex-aid-attack-gashacon-breaker",
+      "ownerId": "kamen-rider-ex-aid",
+      "ownerName": "Kamen Rider Ex-Aid",
+      "type": "attack",
+      "name": "Gashacon Breaker",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Physical / Single)",
+      "description": "Summons the Gashacon Breaker (Hammer or Blade Mode) to smash enemies with digital pixel explosions.",
+      "effect": "35% chance to spawn a recovery item (restores minor HP or +1 AP)."
+    },
+    {
+      "id": "kamen-rider-ex-aid-attack-gashacon-key-slasher",
+      "ownerId": "kamen-rider-ex-aid",
+      "ownerName": "Kamen Rider Ex-Aid",
+      "type": "attack",
+      "name": "Gashacon Key Slasher",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Energy / Multi-Hit 2x)",
+      "description": "(CSM Neo Decadriver) Summons the giant keyblade Gashacon Key Slasher to unleash a dual-element combo slash.",
+      "effect": "Reduces target's ATK and DEF by 15% for 2 turns."
+    },
+    {
+      "id": "kamen-rider-ex-aid-attack-critical-strike",
+      "ownerId": "kamen-rider-ex-aid",
+      "ownerName": "Kamen Rider Ex-Aid",
+      "type": "attack",
+      "name": "Critical Strike",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.85
+      ],
+      "damageText": "185% ATK (Energy / Single)",
+      "description": "Presses the Kimewaza Slot button on the waist to deliver a high-speed strike wrapped in retro game effects.",
+      "effect": "Guaranteed Critical Hit if the target's remaining HP is below 50%."
+    },
+    {
+      "id": "kamen-rider-ex-aid-final-ex-aid",
+      "ownerId": "kamen-rider-ex-aid",
+      "ownerName": "Kamen Rider Ex-Aid",
+      "type": "final",
+      "name": "Ex-Aid",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Energy / Single)",
+      "description": "Leaps across mid-air digital energy blocks and crashes down onto the target with a devastating kick (Mighty Critical Strike).",
+      "effect": "Removes 1 active Buff from the target before dealing damage."
+    },
+    {
+      "id": "kamen-rider-build-attack-drill-crusher",
+      "ownerId": "kamen-rider-build",
+      "ownerName": "Kamen Rider Build",
+      "type": "attack",
+      "name": "Drill Crusher",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.7
+      ],
+      "damageText": "170% ATK (Pierce / Single)",
+      "description": "Summons the Drill Crusher (Blade or Gun Mode) to bore straight through tough enemy armor.",
+      "effect": "Ignores 40% of target DEF and inflicts Bleed for 2 turns."
+    },
+    {
+      "id": "kamen-rider-build-attack-fullbottle-buster",
+      "ownerId": "kamen-rider-build",
+      "ownerName": "Kamen Rider Build",
+      "type": "attack",
+      "name": "Fullbottle Buster",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.9
+      ],
+      "damageText": "190% ATK (Energy / Line AoE)",
+      "description": "(CSM Neo Decadriver) Summons the giant Fullbottle Buster cannon-sword to fire a full-charge energy wave.",
+      "effect": "Hits a line of enemies and shatters their Shields."
+    },
+    {
+      "id": "kamen-rider-build-final-build",
+      "ownerId": "kamen-rider-build",
+      "ownerName": "Kamen Rider Build",
+      "type": "final",
+      "name": "Build",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Energy / Single)",
+      "description": "Cranks the Build Driver lever to trap the target inside physics formula graphs before striking (Vortex Finish).",
+      "effect": "Guaranteed Hit and increases Crit Damage by +40%."
+    },
+    {
+      "id": "kamen-rider-zi-o-attack-zikan-girade",
+      "ownerId": "kamen-rider-zi-o",
+      "ownerName": "Kamen Rider Zi-O",
+      "type": "attack",
+      "name": "Zikan Girade",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Time / Single)",
+      "description": "Summons the clock-hand sword/gun Zikan Girade to unleash a temporal energy slash.",
+      "effect": "Reduces target's Turn Meter / delays their turn by 20%."
+    },
+    {
+      "id": "kamen-rider-zi-o-attack-saikyo-girade",
+      "ownerId": "kamen-rider-zi-o",
+      "ownerName": "Kamen Rider Zi-O",
+      "type": "attack",
+      "name": "Saikyo Girade",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Time + Slash / Single)",
+      "description": "(CSM Neo Decadriver) Combines the Zikan Girade with the Saikyo Zikan Girade face-blade for a kingly temporal slash.",
+      "effect": "Delays target's turn by 35% and ignores 30% DEF."
+    },
+    {
+      "id": "kamen-rider-zi-o-final-zi-o",
+      "ownerId": "kamen-rider-zi-o",
+      "ownerName": "Kamen Rider Zi-O",
+      "type": "final",
+      "name": "Zi-O",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.8
+      ],
+      "damageText": "280% ATK (Time / Single)",
+      "description": "Projects glowing Katakana characters in mid-air and kicks them straight into the enemy (Time Break).",
+      "effect": "Echoes 25% of total damage dealt to the target at the start of their next turn."
+    },
+    {
+      "id": "kamen-rider-ichigo-nigo-attack-rider-punch",
+      "ownerId": "kamen-rider-ichigo-nigo",
+      "ownerName": "Kamen Rider Ichigo & Nigo",
+      "type": "attack",
+      "name": "Rider Punch",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Physical / Single)",
+      "description": "Delivers a classic straight punch focusing full kinetic power into the fist.",
+      "effect": "Ignores 20% of target DEF."
+    },
+    {
+      "id": "kamen-rider-ichigo-nigo-attack-rider-kick",
+      "ownerId": "kamen-rider-ichigo-nigo",
+      "ownerName": "Kamen Rider Ichigo & Nigo",
+      "type": "attack",
+      "name": "Rider Kick",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Physical / Single)",
+      "description": "Leaps high into the air and delivers an iconic flying kick packed with raw kinetic force.",
+      "effect": "High direct physical damage with no conditional requirements."
+    },
+    {
+      "id": "kamen-rider-ichigo-nigo-final-ichigo-nigo",
+      "ownerId": "kamen-rider-ichigo-nigo",
+      "ownerName": "Kamen Rider Ichigo & Nigo",
+      "type": "final",
+      "name": "Ichigo / Nigo",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.6
+      ],
+      "damageText": "260% ATK (Wind + Physical / Single)",
+      "description": "Absorbs wind energy into the Typhoon belt to unleash the explosive Denkou Rider Kick or Rider Kaiten Kick.",
+      "effect": "Refunds +1 AP after the attack finishes."
+    },
+    {
+      "id": "riderman-attack-rope-arm",
+      "ownerId": "riderman",
+      "ownerName": "Riderman",
+      "type": "attack",
+      "name": "Rope Arm",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.25
+      ],
+      "damageText": "125% ATK (Physical / Single)",
+      "description": "(Riderman) Launches a steel grappling hook from the mechanical arm to snare and pull the enemy.",
+      "effect": "Reduces target's Speed by 25% for 1 turn."
+    },
+    {
+      "id": "riderman-attack-power-arm",
+      "ownerId": "riderman",
+      "ownerName": "Riderman",
+      "type": "attack",
+      "name": "Power Arm",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Heavy / Single)",
+      "description": "(Riderman) Equips a giant mechanical claw to crush enemy defenses.",
+      "effect": "Instantly shatters the target's Shield."
+    },
+    {
+      "id": "kamen-rider-v3-attack-v3-hopper",
+      "ownerId": "kamen-rider-v3",
+      "ownerName": "Kamen Rider V3",
+      "type": "attack",
+      "name": "V3 Hopper",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.5
+      ],
+      "damageText": "150% ATK (Physical / Single)",
+      "description": "(Kamen Rider V3) Launches a belt-mounted recon drone to pinpoint enemy weak spots before striking.",
+      "effect": "Guaranteed Hit and increases Crit Rate by +25% for 2 turns."
+    },
+    {
+      "id": "kamen-rider-v3-riderman-final-v3-riderman",
+      "ownerId": "kamen-rider-v3-riderman",
+      "ownerName": "Kamen Rider V3 & Riderman",
+      "type": "final",
+      "name": "V3 / Riderman",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.65
+      ],
+      "damageText": "265% ATK (Physical / Single)",
+      "description": "Executes the spinning V3 Reverse Double Kick or a full-power Drill Arm strike.",
+      "effect": "Ignores 35% DEF and inflicts Knockback."
+    },
+    {
+      "id": "kamen-rider-x-attack-ridol-whip",
+      "ownerId": "kamen-rider-x",
+      "ownerName": "Kamen Rider X",
+      "type": "attack",
+      "name": "Ridol Whip",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.4
+      ],
+      "damageText": "140% ATK (Thunder / Single)",
+      "description": "(Kamen Rider X) Transforms the Ridol staff into an electrified whip to lash the target.",
+      "effect": "25% chance to inflict Paralyze for 1 turn."
+    },
+    {
+      "id": "kamen-rider-amazon-attack-gag",
+      "ownerId": "kamen-rider-amazon",
+      "ownerName": "Kamen Rider Amazon",
+      "type": "attack",
+      "name": "Gag",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Physical / Single)",
+      "description": "(Kamen Rider Amazon) Unleashes feral, high-speed claws (Dai Setsudan) that shred enemy armor.",
+      "effect": "Inflicts Bleed (damage over time) for 2 turns."
+    },
+    {
+      "id": "kamen-rider-x-amazon-final-x-amazon",
+      "ownerId": "kamen-rider-x-amazon",
+      "ownerName": "Kamen Rider X & Amazon",
+      "type": "final",
+      "name": "X / Amazon",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.6
+      ],
+      "damageText": "260% ATK (Physical / Single)",
+      "description": "Executes the spinning X Kick or the ferocious finishing slash Super Dai Setsudan.",
+      "effect": "Deals +30% bonus damage if the target is affected by Bleed or Paralyze."
+    },
+    {
+      "id": "kamen-rider-stronger-skyrider-attack-sailing-jump",
+      "ownerId": "kamen-rider-stronger-skyrider",
+      "ownerName": "Kamen Rider Stronger & Skyrider",
+      "type": "attack",
+      "name": "Sailing Jump",
+      "apCost": 1,
+      "damageMultipliers": [],
+      "damageText": "0% ATK (Utility / Buff)",
+      "description": "(Skyrider) Activates the belt's gravity control to soar high above ground-based attacks.",
+      "effect": "Increases Evasion by +40% and boosts next attack's ATK by +25%."
+    },
+    {
+      "id": "kamen-rider-stronger-attack-electro-fire",
+      "ownerId": "kamen-rider-stronger",
+      "ownerName": "Kamen Rider Stronger",
+      "type": "attack",
+      "name": "Electro Fire",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Thunder / AoE)",
+      "description": "(Kamen Rider Stronger) Discharges high-voltage electricity into the ground to shock all nearby enemies.",
+      "effect": "Hits all enemies with a 30% chance to inflict Paralyze."
+    },
+    {
+      "id": "kamen-rider-stronger-skyrider-final-stronger-skyrider",
+      "ownerId": "kamen-rider-stronger-skyrider",
+      "ownerName": "Kamen Rider Stronger & Skyrider",
+      "type": "final",
+      "name": "Stronger / Skyrider",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.65
+      ],
+      "damageText": "265% ATK (Thunder / Wind / Single)",
+      "description": "Unleashes the Stronger Electro Kick or the high-velocity aerial dive Sky Kick.",
+      "effect": "Ignores 30% DEF and increases Crit Rate by +20%."
+    },
+    {
+      "id": "kamen-rider-zx-attack-cross-shuriken",
+      "ownerId": "kamen-rider-zx",
+      "ownerName": "Kamen Rider ZX",
+      "type": "attack",
+      "name": "Cross Shuriken",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.35
+      ],
+      "damageText": "135% ATK (Ranged / Multi-Hit 2x)",
+      "description": "(Kamen Rider ZX) Hurls high-speed energy-charged ninja stars at the opponent.",
+      "effect": "Strikes 2 times with +20% bonus Crit Rate."
+    },
+    {
+      "id": "kamen-rider-super-1-attack-super-hand",
+      "ownerId": "kamen-rider-super-1",
+      "ownerName": "Kamen Rider Super-1",
+      "type": "attack",
+      "name": "Super Hand",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.65
+      ],
+      "damageText": "165% ATK (Fire + Thunder / Single)",
+      "description": "(Kamen Rider Super-1) Strikes with the mechanical Five Hands gauntlets (Elek/Thermal) to blast the target.",
+      "effect": "35% chance to inflict Burn for 2 turns."
+    },
+    {
+      "id": "kamen-rider-super-1-zx-final-super-1-zx",
+      "ownerId": "kamen-rider-super-1-zx",
+      "ownerName": "Kamen Rider Super-1 & ZX",
+      "type": "final",
+      "name": "Super-1 / ZX",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.65
+      ],
+      "damageText": "265% ATK (Physical / Single)",
+      "description": "Executes the martial-arts Super Rider Getsumen Kick or the explosive ZX Kick.",
+      "effect": "Dispels 1 enemy Buff and ignores 25% DEF."
+    },
+    {
+      "id": "kamen-rider-black-attack-rider-punch",
+      "ownerId": "kamen-rider-black",
+      "ownerName": "Kamen Rider Black",
+      "type": "attack",
+      "name": "Rider Punch",
+      "apCost": 1,
+      "damageMultipliers": [
+        1.45
+      ],
+      "damageText": "145% ATK (Physical / Single)",
+      "description": "(Black) High-speed punch infused with Kingstone energy.",
+      "effect": "Ignores 20% of target DEF."
+    },
+    {
+      "id": "kamen-rider-black-attack-rider-kick",
+      "ownerId": "kamen-rider-black",
+      "ownerName": "Kamen Rider Black",
+      "type": "attack",
+      "name": "Rider Kick",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.75
+      ],
+      "damageText": "175% ATK (Physical / Single)",
+      "description": "(Black) Classic flying kick that triggers an internal thermal explosion upon impact.",
+      "effect": "Reliable single-target physical strike with high accuracy."
+    },
+    {
+      "id": "kamen-rider-black-rx-attack-revolcane",
+      "ownerId": "kamen-rider-black-rx",
+      "ownerName": "Kamen Rider Black RX",
+      "type": "attack",
+      "name": "Revolcane",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Light / Single)",
+      "description": "(Black RX) Summons the photon saber Revolcane and impales the opponent, detonating them from within.",
+      "effect": "Deals +30% bonus damage against Dark or Monster-type enemies."
+    },
+    {
+      "id": "kamen-rider-black-black-rx-final-black-rx",
+      "ownerId": "kamen-rider-black-black-rx",
+      "ownerName": "Kamen Rider Black & Black RX",
+      "type": "final",
+      "name": "Black / RX",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.75
+      ],
+      "damageText": "275% ATK (Light + Fire / Single)",
+      "description": "Channels full solar Kingstone power into the Revolcane to pierce and obliterate the target.",
+      "effect": "Cleanses all negative Debuffs from the user before attacking."
+    },
+    {
+      "id": "kamen-rider-shin-attack-spine-cutter",
+      "ownerId": "kamen-rider-shin",
+      "ownerName": "Kamen Rider Shin",
+      "type": "attack",
+      "name": "Spine Cutter",
+      "apCost": 2,
+      "damageMultipliers": [
+        1.6
+      ],
+      "damageText": "160% ATK (Physical / Single)",
+      "description": "(Kamen Rider Shin) Slashes the opponent ferociously using sharp forearm blades.",
+      "effect": "Inflicts Bleed for 2 turns and restores 10% of user's HP."
+    },
+    {
+      "id": "kamen-rider-j-attack-jumbo-formation",
+      "ownerId": "kamen-rider-j",
+      "ownerName": "Kamen Rider J",
+      "type": "attack",
+      "name": "Jumbo Formation",
+      "apCost": 3,
+      "damageMultipliers": [
+        1.95
+      ],
+      "damageText": "195% ATK (Earth / AoE)",
+      "description": "(Kamen Rider J) Absorbs nature's J-Power to grow to giant size and stomp the battlefield.",
+      "effect": "Hits all enemies and temporarily boosts user's HP/DEF by +25%."
+    },
+    {
+      "id": "kamen-rider-shin-zo-j-final-shin-zo-j",
+      "ownerId": "kamen-rider-shin-zo-j",
+      "ownerName": "Kamen Rider Shin, ZO & J",
+      "type": "final",
+      "name": "Shin / ZO / J",
+      "apCost": 4,
+      "damageMultipliers": [
+        2.7
+      ],
+      "damageText": "270% ATK (Physical / Single)",
+      "description": "Unleashes the High-Frequency Slash, ZO Kick, or giant-sized J Kick.",
+      "effect": "Massive single-target damage with +25% bonus Crit Damage."
+    }
+  ]
+}
