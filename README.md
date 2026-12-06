@@ -1,2 +1,2 @@
-# bot discord JMK
-Kamen Rider Bot tapi versi jomok
+# bot discord Kamen Raida
+Kamen Rider Bot 
